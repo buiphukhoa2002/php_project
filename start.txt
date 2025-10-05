@@ -1,0 +1,7 @@
+php -S localhost:5000 -t public
+
+
+'/api/students/'
+'/api/students/{id}'
+'/api/students/search/name/{name}'
+'/api/students/class/{classId}'
